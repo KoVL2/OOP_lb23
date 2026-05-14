@@ -94,7 +94,6 @@ namespace FunctionPlotter
             double tMin = 0;
             double tMax = 2 * Math.PI;
             double step = 0.05; // чим менше крок, тим гладкіша крива
-
             int count = (int)((tMax - tMin) / step) + 1;
             PointF[] points = new PointF[count];
 
@@ -103,14 +102,14 @@ namespace FunctionPlotter
                 double t = tMin + i * step;
                 // Формули з варіанту 11
                 double x = a * Math.Cos(t) * (1 + Math.Cos(t));
-                double y = a * Math.Sin(t) * (1 + Math.Cos(t));
-
+                double y = a * Math.Sin(t) * Math.Pow(1 + Math.Cos(t), a);
                 // Перетворення в екранні координати
                 float screenX = ox + (float)(x * scale);
-                float screenY = oy - (float)(y * scale); // Y вісь направлена вниз
+                float screenY = oy - (float)(y * scale);// Y вісь направлена вниз
                 points[i] = new PointF(screenX, screenY);
             }
             return points;
         }
+        
     }
 }
