@@ -1,0 +1,11 @@
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб23\FunctionPlotter\FunctionPlotter\bin\Debug\FunctionPlotter.exe.config
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб23\FunctionPlotter\FunctionPlotter\bin\Debug\FunctionPlotter.exe
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб23\FunctionPlotter\FunctionPlotter\bin\Debug\FunctionPlotter.pdb
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб23\FunctionPlotter\FunctionPlotter\obj\Debug\FunctionPlotter.csproj.AssemblyReference.cache
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб23\FunctionPlotter\FunctionPlotter\obj\Debug\FunctionPlotter.Form1.resources
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб23\FunctionPlotter\FunctionPlotter\obj\Debug\FunctionPlotter.Properties.Resources.resources
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб23\FunctionPlotter\FunctionPlotter\obj\Debug\FunctionPlotter.csproj.GenerateResource.cache
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб23\FunctionPlotter\FunctionPlotter\obj\Debug\FunctionPlotter.csproj.CoreCompileInputs.cache
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб23\FunctionPlotter\FunctionPlotter\obj\Debug\FunctionPlotter.exe
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб23\FunctionPlotter\FunctionPlotter\obj\Debug\FunctionPlotter.pdb
+G:\Інститут\ППІ\2 курс\2 семестр\ООП\лб23\FunctionPlotter\FunctionPlotter\obj\Debug\FunctionPlotter.exe.config
